@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root{
+    --corFundo: #00030C;
+    --textoPrincipal:#FFFFFF;
+    --textoSecundario:#C0C0C0;
+    --btnAzul:#167BF7;
+    --tituloTamanho:28px;
+    --subtituloTamanho:48px;
+    --textoTamanho:16px;
+    --subtextoTamanho:12px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--corFundo);
+    font-family: 'Inter';
+}
+.principal{
+    background-image: url(../assets/images/Background.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    text-align: center;
+}
+.container{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    color: var(--textoPrincipal);
+    align-items: center;
+    padding: 0 6em;
+}
+.btnPrincipal{
+    background-color: var(--btnAzul);
+    color: var(--textoPrincipal);
+    text-decoration: none;
+    padding: 1em;
+    border-radius: 5px;
+    display: block;
+    margin-bottom: 1em;
+    transition-duration: 0.5s;
+}
+.btnPrincipal:hover{
+    background-color: #9500ff;
+    color: var(--corFundo);
+}
+.btnSecundario{
+    background-color: transparent;
+    border: 2px solid var(--textoPrincipal);
+}
+.btnSecundario:hover{
+    background-color: var(--textoPrincipal);
+}
+.subtexto{
+    font-size: var(--subtextoTamanho);
+    color: var(--textoSecundario);
+}
+.comboImagem{
+    margin: 2em 0;
+}
+.Titulo{
+    font-size: var(--tituloTamanho);
+}
+.texto{
+    font-size: var(--textoTamanho);
+    color: var(--textoPrincipal);
+    margin-bottom: 1em;
+}
+.Subtitulo{
+    font-size: var(--subtituloTamanho);
+    color: var(--textoPrincipal);
+    margin-bottom: 0.1em;
+}
+.btn{
+    width: max-content;
+}
+.secundario{
+    gap: 2em;
+}
+.lista{
+    display: flex;
+    color: var(--textoPrincipal);
+    list-style-type: none;
+    text-align: center;
+    justify-content: center;
+    margin: 2em 0 5em;
+}
+.dispositivos{
+    text-align: center;
+}
+.link{
+    text-decoration: none;
+    color: var(--textoPrincipal);
+    transition-duration: 0.2s;
+}
+.link:hover{
+    text-decoration: underline;
+    color: #9500ff;
+}
+.dois{
+    gap: 2em;
+    margin: 2em 0;
+}
+.footer{
+    text-align: center;
+}
+.s-footer{
+    margin-bottom: 1em;
+}
